@@ -1,0 +1,21 @@
+{
+  "name": "feni-polytechnic-management-system-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Next.js frontend for Feni Government Polytechnic Institute Student Management System",
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "next start --port 3000"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

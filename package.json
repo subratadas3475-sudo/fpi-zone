@@ -1,0 +1,26 @@
+{
+  "name": "feni-polytechnic-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Student Management System for Feni Government Polytechnic Institute, Bangladesh",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "install:prod": "npm --prefix backend ci --omit=dev && npm --prefix frontend ci",
+    "dev": "concurrently -n \"API,WEB\" -c \"blue,green\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "start": "concurrently -n \"API,WEB\" -c \"blue,green\" \"npm --prefix backend run start\" \"npm --prefix frontend run start\"",
+    "start:backend": "npm --prefix backend run start",
+    "start:frontend": "npm --prefix frontend run start",
+    "db:init": "npm --prefix backend run db:init",
+    "seed:admin": "npm --prefix backend run seed:admin",
+    "seed:academic": "npm --prefix backend run seed:academic"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

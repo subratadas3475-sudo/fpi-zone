@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Role Theme: Admin (Navy Blue) */
+  --color-admin-dark: #0f172a;
+  --color-admin: #172554;
+  --color-admin-secondary: #1e3a8a;
+  --color-admin-light: #1e3a8a;
+  --color-admin-soft: #eff6ff;
+  --color-admin-bg: #f8fafc;
+
+  /* Role Theme: Teacher (Forest Green) */
+  --color-teacher-dark: #0f3d24;
+  --color-teacher: #14532d;
+  --color-teacher-secondary: #166534;
+  --color-teacher-light: #166534;
+  --color-teacher-soft: #ecfdf5;
+  --color-teacher-bg: #f8fafc;
+
+  /* Role Theme: Student (Orange) */
+  --color-student-dark: #c2410c;
+  --color-student: #ea580c;
+  --color-student-secondary: #f97316;
+  --color-student-light: #f97316;
+  --color-student-soft: #ffedd5;
+  --color-student-bg: #f8fafc;
+}
